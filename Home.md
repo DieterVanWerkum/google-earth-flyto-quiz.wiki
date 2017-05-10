@@ -2,12 +2,13 @@
 
 Embedded in the code you'll find lot's of very detailed instructions (in comments). But here's some general information.
 
-***********************************************
+
+***
 ### Contents:
 1. What you should at least know about the code
 2. Some tips & tricks
+***
 
-***********************************************
 
 ### 1. What you should at least know about the code
 
