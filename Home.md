@@ -1,16 +1,27 @@
-# Welcome to the google-earth-flyto-quiz wiki
-
-Embedded in the code you'll find lot's of very detailed instructions (in comments). But here's some general information.
+### Welcome to the google-earth-flyto-quiz wiki
 
 
-***
 ### Contents:
-1. What you should at least know about the code
-2. Some tips & tricks
-***
+1. My dream
+2. What you should at least know about the code
+3. Some tips & tricks
 
 
-### 1. What you should at least know about the code
+### 1. My dream
+
+More than a decade after Google (Alphabet) acquired Keyhole I still dream of every teacher starting every schoolday of with exploring a 3D model of our planet. For the last ten years I contributed to this goal as Google Earth Community member 'Daarbennikweer' and as aotp.nl for customers.
+
+Installation of (the original) Google Earth proved to be an obstacle for many but with the launch of (the new) Google Earth for Chrome and Android we witness the start of a serious competition in implementing 3D webfacing GIS. AGI's Cesium pioneered in this field and strives even to implement all functionality of the OGC-KML standard. Until now the standard for so called "earth browsers" but form now on for all webbrowsers. Besides WebGL we also have the very promissing 'Webassembly' initiative, which promises every programmer a chance to develop for the web. Now there's a chance!
+
+The only way however to keep big business committed to this important race will be the emergence of a large user base. For that we need lots of accessible tools and applications which I can't build all by myself. This is why I put this KML template before the millions of developers on Github. 
+
+I hope to see lots of branches and forks here that will help to realise my dream.
+
+Best regards,
+Dieter
+
+
+### 2. What you should at least know about the code
 
 I tried to set the KML file up in a way non-programmers can just 'replace' and 'fill in'. If you leave everything between < > that you don't understand alone you'll be fine! For instance: `<br>, <p> en <font color="#111111">` at the beginning of lines take care of a tidy layout.
 
@@ -37,7 +48,7 @@ Last but not least: saving your file with the extension .kml will make it readab
  
 
 
-### 2. Some tips & tricks
+### 3. Some tips & tricks
 
 The correct answer needn't always be the second option. If you firts note down the number of the correct answers below you can easily adjust the code so that won't be the case.
 
