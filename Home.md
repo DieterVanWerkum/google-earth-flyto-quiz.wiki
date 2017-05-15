@@ -3,7 +3,7 @@
 
 ### Contents:
 1. My dream
-2. What you should at least know about the code
+2. Instruction for non programmers (and teachers!)
 3. Some tips & tricks
 
 
