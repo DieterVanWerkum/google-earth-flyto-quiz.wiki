@@ -30,8 +30,8 @@ Between '>' and '<' you'll write the texts that people will see on their screen.
 
 This quiz implements KML 2.2. Google extensions "flyto" and "balloon".
 (Note: this is a drastic change from version 1!)
-- incorrect answers are processed by <a href="#FOLDER-ID;balloon">
-- correct answers are processed by <a href="#PLACEMARK-ID;flyto"> (clicking the placemark will show the link to the next question).
+- incorrect answers are processed by a href="#FOLDER-ID;balloon" 
+- correct answers are processed by a href="#PLACEMARK-ID;flyto" (clicking the placemark will show the link to the next question).
 
 You'd best note the GPS-coördinates upfront. They can be found at the bottom of the screen, under the viewer in classic Google Earth. Don't forget to adjust the Settings in Google Earth to 'decimal coördinates' (via the top menu). 
 
@@ -50,13 +50,21 @@ Last but not least: saving your file with the extension .kml will make it readab
 The correct answer needn't always be the second option. If you firts note down the number of the correct answers below you can easily adjust the code so that won't be the case.
 
 question 1: correct answer ID: q1a..... ; GPS-coördinates (............  ,  ...............)
+
 question 2: correct answer ID: q2a..... ; GPS-coördinates (............  ,  ...............)
+
 question 3: correct answer ID: q3a..... ; GPS-coördinates (............  ,  ...............)
+
 question 4: correct answer ID: q4a..... ; GPS-coördinates (............  ,  ...............)
+
 question 5: correct answer ID: q5a..... ; GPS-coördinates (............  ,  ...............)
+
 question 6: correct answer ID: q6a..... ; GPS-coördinates (............  ,  ...............)
+
 question 7: correct answer ID: q7a..... ; GPS-coördinates (............  ,  ...............)
+
 question 8: correct answer ID: q8a..... ; GPS-coördinates (............  ,  ...............)
+
  
 You can expand the number of questions by copying an allready existing question (multiple-choice or true-or-false) and . . .
 1. Up the id-numbers acordingly;
